@@ -1,0 +1,61 @@
+job_id,title,required_skills,preferred_skills,created_at
+J001,Web Developer,fast api;Python3;git;React.js,django;CSS,2026-06-28T22:00:00
+J002,ML Engineer,Docker;ML;JS;SQL,Node.js;ReactJS,2026-07-01T04:00:00
+J003,ML Engineer,ReactJS;SQL;html5;Django,Machine Learning;javascript,2026-07-04T18:00:00
+J004,Web Developer,React;Machine Learning;NodeJS;html5,sql;FastAPI,2026-07-07T01:00:00
+J005,ML Engineer,Django;JavaScript;NodeJS;css3,FastAPI;Machine Learning,2026-07-10T05:00:00
+J006,Backend Developer,git;javascript;css3;NodeJS,Docker;SQL,2026-07-13T13:00:00
+J007,Web Developer,Machine Learning;React.js;Django;Python3,Git;HTML,2026-07-16T16:00:00
+J008,Frontend Developer,fast api;Django;SQL;JavaScript,NodeJS;ReactJS,2026-07-19T16:00:00
+J009,Web Developer,css3;ML;git;Docker,Django;ReactJS,2026-07-22T21:00:00
+J010,Frontend Developer,Python3;React;Docker;javascript,Git;django,2026-07-25T00:00:00
+J011,Python Developer,Docker;SQL;ML;python,git;Django,2026-07-28T03:00:00
+J012,Python Developer,ML;sql;CSS;JS,React.js;django,2026-07-31T21:00:00
+J013,Frontend Developer,Git;fast api;JavaScript;HTML,NodeJS;SQL,2026-08-03T23:00:00
+J014,Backend Developer,git;React;SQL;ML,Docker;JS,2026-08-06T22:00:00
+J015,Python Developer,css3;Django;React;Python3,Machine Learning;Docker,2026-08-09T02:00:00
+J016,Python Developer,SQL;Docker;React;css3,fast api;JS,2026-08-12T14:00:00
+J017,Web Developer,django;html5;NodeJS;git,Python3;CSS,2026-08-15T04:00:00
+J018,ML Engineer,django;fast api;javascript;node js,HTML;React,2026-08-18T14:00:00
+J019,Frontend Developer,JS;python;FastAPI;node js,html5;sql,2026-08-21T15:00:00
+J020,Backend Developer,Git;Python;javascript;css3,Machine Learning;Docker,2026-08-24T13:00:00
+J021,Web Developer,docker;django;ML;Git,node js;React.js,2026-08-28T21:00:00
+J022,Web Developer,Python;fast api;javascript;Machine Learning,css3;html5,2026-08-31T15:00:00
+J023,Python Developer,python;ML;React.js;docker,HTML;git,2026-09-03T07:00:00
+J024,Backend Developer,CSS;Django;Node.js;fast api,Python3;Machine Learning,2026-09-06T12:00:00
+J025,Web Developer,docker;fast api;css3;django,ML;HTML,2026-09-09T01:00:00
+J026,ML Engineer,node js;docker;React.js;Python,Django;JavaScript,2026-09-12T20:00:00
+J027,Web Developer,CSS;javascript;HTML;NodeJS,SQL;fast api,2026-09-15T06:00:00
+J028,Frontend Developer,node js;HTML;python;FastAPI,CSS;React.js,2026-09-18T21:00:00
+J029,Web Developer,HTML;Git;css3;ML,JS;django,2026-09-21T18:00:00
+J030,Backend Developer,HTML;Git;ReactJS;sql,fast api;JS,2026-09-24T09:00:00
+J031,ML Engineer,fast api;Machine Learning;React.js;Git,docker;SQL,2026-09-27T22:00:00
+J032,Python Developer,Django;Machine Learning;css3;HTML,SQL;Docker,2026-09-30T13:00:00
+J033,ML Engineer,React;SQL;javascript;docker,Machine Learning;node js,2026-10-03T01:00:00
+J034,ML Engineer,Docker;ML;ReactJS;fast api,html5;node js,2026-10-06T16:00:00
+J035,ML Engineer,Python3;FastAPI;SQL;ReactJS,css3;HTML,2026-10-09T07:00:00
+J036,Backend Developer,docker;node js;javascript;Git,FastAPI;React.js,2026-10-12T01:00:00
+J037,ML Engineer,SQL;Python3;django;css3,JS;docker,2026-10-15T04:00:00
+J038,Frontend Developer,Node.js;django;ML;React,javascript;SQL,2026-10-18T02:00:00
+J039,Frontend Developer,React.js;docker;Django;Git,ML;javascript,2026-10-21T06:00:00
+J040,Backend Developer,React;docker;git;fast api,Python;django,2026-10-24T10:00:00
+J041,Web Developer,ML;FastAPI;CSS;Git,Python3;JS,2026-10-28T20:00:00
+J042,Backend Developer,Python;Docker;node js;React.js,ML;HTML,2026-10-31T21:00:00
+J043,Python Developer,FastAPI;Docker;JavaScript;Python,css3;Django,2026-11-03T10:00:00
+J044,Backend Developer,git;ReactJS;SQL;html5,Machine Learning;Docker,2026-11-06T20:00:00
+J045,Python Developer,docker;git;node js;Python,fast api;javascript,2026-11-09T16:00:00
+J046,Web Developer,html5;fast api;Python3;CSS,javascript;sql,2026-11-12T07:00:00
+J047,Frontend Developer,Python3;ML;Docker;javascript,Node.js;fast api,2026-11-15T00:00:00
+J048,Frontend Developer,ReactJS;HTML;Machine Learning;JavaScript,Git;node js,2026-11-18T07:00:00
+J049,ML Engineer,CSS;Docker;ML;NodeJS,sql;Django,2026-11-21T02:00:00
+J050,Web Developer,docker;fast api;ReactJS;NodeJS,sql;CSS,2026-11-24T02:00:00
+J051,ML Engineer,Git;FastAPI;django;docker,html5;Node.js,2026-11-27T00:00:00
+J052,Backend Developer,Docker;Django;CSS;git,Machine Learning;JS,2026-11-30T09:00:00
+J053,Python Developer,React.js;sql;node js;Git,Python;html5,2026-12-03T16:00:00
+J054,Frontend Developer,ML;FastAPI;css3;JS,Django;ReactJS,2026-12-06T07:00:00
+J055,Web Developer,django;Machine Learning;Python;React.js,JS;HTML,2026-12-09T16:00:00
+J056,Web Developer,FastAPI;css3;django;Python,React;HTML,2026-12-12T15:00:00
+J057,ML Engineer,Machine Learning;django;html5;CSS,fast api;Python3,2026-12-15T01:00:00
+J058,Frontend Developer,html5;django;git;NodeJS,sql;React.js,2026-12-18T07:00:00
+J059,Frontend Developer,Python3;ML;JavaScript;CSS,Git;Node.js,2026-12-21T02:00:00
+J060,Python Developer,django;git;NodeJS;React,HTML;css3,2026-12-25T10:00:00
